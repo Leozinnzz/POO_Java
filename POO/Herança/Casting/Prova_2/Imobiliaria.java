@@ -97,11 +97,6 @@ public class Imobiliaria {
 		return null;
 	}
 	
-	
-	
-	
-	
-	
 	public Imovel[] getImoveis(){
 		return imoveis; 
 	}
